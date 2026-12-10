@@ -1,19 +1,76 @@
-<!--index.html-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-  <!-- displays site properly based on user's device -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-    <title> JavaScript</title>
-    <link rel="stylesheet" href="CSS/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Justin B. Rendon | Portfolio</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./Astroid.png">
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
-
 <body>
-    <h1>  JavaScript Tutorial</h1>
-    <p >Welcome to my website with JavaScript.</p>
-    <button class="my-btn" id="btn-1" onclick="displayMessage()">Add Paragraph</button>
-    <script src="js/buttonScript.js"></script>
+  <header class="header">
+    <img src="/Profile_pic.jpg" alt="Profile picture of Justin B. Rendon" class="profile-pic">
+    <h1>Justin B. Rendon</h1>
+    <p class="tagline">Portfolio</p>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p>Welcome to my first website.</p>
+      <p>Here are some of the things I can do.</p>
+    </section>
+
+    <section class="grid">
+      <!-- Skills -->
+      <div class="card" id="skills">
+        <h2>My Skills</h2>
+        <ul>
+          <li>Creativity</li>
+          <li>Communication</li>
+          <li>Team Developer</li>
+        </ul>
+      </div>
+
+      <!-- About -->
+      <div class="card" id="about">
+        <h2>About Me</h2>
+        <p>
+          I will increase the value of your company by 
+          taking proactive action and maintaining due 
+          diligence in all responsibilities. My infectious
+           energy to work will inspire higher production 
+           and expertise team wide.
+        </p>
+      </div>
+
+      <!-- Projects -->
+      <div class="card" id="projects">
+        <h2>Projects</h2>
+        <ul class="project-list">
+          <li><a href="https://github.com/CS210-Fall2026/fall2026-lexer-jbrendon-hub" target="_blank" rel="noopener">Lexer</a></li>
+          <li><a href="https://github.com/CS270-Fall2026/fall2026-pa1-tictactoe-jbrendon-hub" target="_blank" rel="noopener">TicTacToe</a></li>
+          <li><a href="https://github.com/CS270-Fall2026/fall2026-pa2-parser-jbrendon-hub" target="_blank" rel="noopener">Parser</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="card" id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:jbrendon263@gmail.com">jbrendon263@gmail.com</a></p>
+        <p><a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+    </section>
+
+    <div class="button-wrapper">
+  <a href="./Justin Rendon_Resume 2026.pdf" target="_blank" class="btn" rel="noopener">
+    View My Resume
+  </a>
+</div>
+    
+  </main>
+
 </body>
-
-
+</html>
